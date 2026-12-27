@@ -1,3 +1,5 @@
+# Read-Only Windows Security Configuration Explorer
+
 # Windows Security Settings Explorer
 
 A **read-only** graphical security inventory for Windows 11 (also usable on other compatible Windows installations). Windows PowerShell 5.1, Windows Forms, built-in Windows cmdlets, `secedit` and `auditpol`; no third-party dependencies, policy changes, network requests or downloads.
